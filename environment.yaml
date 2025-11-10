@@ -1,0 +1,10 @@
+name: ae-bv-decomposition
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy
+  - matplotlib
+  - pytorch
+  - jupyter
+  - scikit-learn
